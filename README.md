@@ -39,6 +39,10 @@ Selected projects and technical writing about cloud platforms, CI/CD, software a
 
 A creator-commerce SaaS for payment links, digital products and sales operations. Source code is private.
 
+### [Cloudstore Africa](https://cloudstore.africa/)
+
+An African sovereign cloud platform operated by ST DIGITAL. I contributed to its design, implementation and delivery.
+
 ## Open-source labs
 
 - [Azure Terraform OIDC Lab](https://github.com/Edd88-pixel/azure-terraform-oidc-lab) — an attributed extension of the Microsoft Azure sample with Container Apps and infrastructure validation.
