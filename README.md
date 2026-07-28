@@ -13,15 +13,23 @@ Based in Douala, Cameroon · Available for Cloud and DevOps opportunities
 - Observability with OpenTelemetry, Application Insights, Prometheus and Grafana
 - TypeScript, React, Node.js and PostgreSQL
 
-## Featured work
+## Open-source contributions
 
-### [Azure Platform Blueprint](https://github.com/Edd88-pixel/azure-platform-blueprint)
+I contribute production-focused improvements to established developer tooling, cloud and security projects.
 
-A production-oriented Terraform blueprint for Azure Container Apps, secure identity, observability and CI validation. It is designed to be reviewed and reproduced without creating paid resources by default.
+### Merged upstream
 
-### [AgriSense Diagnostics](https://github.com/Edd88-pixel/agrisense-diagnostics)
+- **[Datadog Stratus Red Team #912](https://github.com/DataDog/stratus-red-team/pull/912)** — mapped IAM role backdooring to AWS Threat Technique Catalog `T1098.003`, making existing attack-simulation coverage discoverable in generated documentation and metadata.
+- **[Coder Registry #939](https://github.com/coder/registry/pull/939)** — shipped a secure CloudCLI workspace module with loopback-only exposure, health checks, idempotent startup, Terraform and TypeScript tests, and real Coder workspace validation.
+- **[Coder Registry #937](https://github.com/coder/registry/pull/937)** — added configurable `open_in` behavior to the VS Code Web module while preserving its existing default and compatibility.
 
-An AI-assisted plant health platform built with React, Node.js, Supabase and Docker. It includes image-based diagnostics, agronomic guidance, realtime workflows and report generation.
+### Currently in review
+
+- **[Coder Registry #938](https://github.com/coder/registry/pull/938)** — hardens Jupyter Notebook and JupyterLab modules by binding services to loopback by default and validating explicit overrides.
+- **[Coder Registry #955](https://github.com/coder/registry/pull/955)** — adds reusable, tested extension pre-installation support to `vscode-desktop-core`, including finite login-blocking orchestration and real workspace validation.
+- **[PayPal Agent Toolkit #83](https://github.com/paypal/agent-toolkit/pull/83)** — proposes a repository-specific vulnerability reporting policy covering private disclosure, security boundaries and coordinated research.
+
+## Selected products
 
 ### [Portfolio](https://portfolio-eddy.vercel.app)
 
