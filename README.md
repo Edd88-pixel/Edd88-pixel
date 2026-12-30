@@ -6,6 +6,12 @@ Based in Douala, Cameroon · Available for Cloud and DevOps opportunities
 
 ## Featured projects
 
+### [Campus PaaS](https://github.com/Edd88-pixel/campus-paas-showcase)
+
+I built a deployment platform for students sharing a university lab. Students import a GitHub repository, review the services Campus detects and track each release. Administrators manage quotas and monitor the shared infrastructure.
+
+[Watch the product tour](https://github.com/Edd88-pixel/campus-paas-showcase#campus-paas) · [Explore the architecture](https://github.com/Edd88-pixel/campus-paas-showcase/blob/main/docs/architecture.md) · Private source
+
 ### [CKA Lab for Apple Silicon](https://github.com/Edd88-pixel/cka-lab)
 
 I built a Go CLI that runs persistent Kubernetes clusters in Ubuntu VMs on a Mac. Start with a working cluster or bootstrap one with kubeadm, upgrade nodes one at a time, and test control plane failover with three etcd members.
