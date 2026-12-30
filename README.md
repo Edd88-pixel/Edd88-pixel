@@ -6,12 +6,6 @@ Based in Douala, Cameroon · Available for Cloud and DevOps opportunities
 
 ## Featured projects
 
-### [Campus PaaS](https://github.com/Edd88-pixel/campus-paas-showcase)
-
-I built a deployment platform for students sharing a university lab. Students import a GitHub repository, review the services Campus detects and track each release. Administrators manage quotas and monitor the shared infrastructure.
-
-[Watch the product tour](https://github.com/Edd88-pixel/campus-paas-showcase#campus-paas) · [Explore the architecture](https://github.com/Edd88-pixel/campus-paas-showcase/blob/main/docs/architecture.md) · Private source
-
 ### [CKA Lab for Apple Silicon](https://github.com/Edd88-pixel/cka-lab)
 
 I built a Go CLI that runs persistent Kubernetes clusters in Ubuntu VMs on a Mac. Start with a working cluster or bootstrap one with kubeadm, upgrade nodes one at a time, and test control plane failover with three etcd members.
@@ -23,6 +17,12 @@ I built a Go CLI that runs persistent Kubernetes clusters in Ubuntu VMs on a Mac
 I built a Terraform reference architecture for Azure Container Apps. The app uses a managed identity to pull images from Azure Container Registry and read secrets from Key Vault. GitHub Actions uses OIDC to generate a Terraform plan for review without storing Azure credentials.
 
 [Explore the architecture](https://github.com/Edd88-pixel/azure-platform-blueprint#architecture) · [Read the operations runbook](https://github.com/Edd88-pixel/azure-platform-blueprint/blob/main/docs/runbook.md)
+
+### [Campus PaaS](https://github.com/Edd88-pixel/campus-paas-showcase)
+
+I built a deployment platform for students sharing a university lab. Students import a GitHub repository, review the services Campus detects and track each release. Administrators manage quotas and monitor the shared infrastructure.
+
+[Watch the product tour](https://github.com/Edd88-pixel/campus-paas-showcase#campus-paas) · [Explore the architecture](https://github.com/Edd88-pixel/campus-paas-showcase/blob/main/docs/architecture.md) · Private source
 
 ## Focus
 
@@ -51,7 +51,7 @@ I contribute production-focused improvements to established developer tooling, c
 
 ## Selected products
 
-### [Portfolio](https://portfolio-eddy.vercel.app)
+### [Portfolio](https://eddymarc.com)
 
 Selected projects and technical writing about cloud platforms, CI/CD, software architecture, security and observability. Source code is private.
 
@@ -70,6 +70,6 @@ An African sovereign cloud platform operated by ST DIGITAL. I contributed to its
 
 ## Contact
 
-- [Portfolio](https://portfolio-eddy.vercel.app)
+- [Portfolio](https://eddymarc.com)
 - [LinkedIn](https://www.linkedin.com/in/eddy-marc/)
 - [Email](mailto:emarc8467@gmail.com)
