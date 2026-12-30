@@ -4,6 +4,14 @@ Cloud & DevOps Engineer focused on building secure, observable and maintainable 
 
 Based in Douala, Cameroon · Available for Cloud and DevOps opportunities
 
+## Featured project
+
+### [CKA Lab for Apple Silicon](https://github.com/Edd88-pixel/cka-lab)
+
+I built a Go CLI that runs persistent Kubernetes clusters in Ubuntu VMs on a Mac. Start with a working cluster or bootstrap one with kubeadm, upgrade nodes one at a time, and test control plane failover with three etcd members.
+
+[Try a kubelet recovery exercise](https://github.com/Edd88-pixel/cka-lab#diagnose-a-failed-worker) · [Explore the four lab profiles](https://github.com/Edd88-pixel/cka-lab/blob/main/PROFILES.md)
+
 ## Focus
 
 - Azure infrastructure and platform engineering
